@@ -15,9 +15,6 @@
   # pickaxe
   find-code = log -p -S
   find-commit = log --all --grep
-  # stash show = stash show -p
-  aside = "!git stash push -m $1 #"
-  back = "!git stash apply $(git stash list | grep '$1' | cut -d: -f1); #"
 [color]
   ui = auto
 [commit]
@@ -63,7 +60,7 @@
 [user]
   name = Capi Huamani
   email = barraponto@gmail.com
-  signingKey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIH/t/gNLK+BUP1PilDXPnHumUKcQS6uMgcoQpBvR3H+U harpo
+  signingKey = {{ .git_signing_key }}
 [rerere]
   enabled = true
 
